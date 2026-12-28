@@ -1,0 +1,22 @@
+<svg width="100%" height="110" viewBox="0 0 1000 110" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f7ff">
+        <animate attributeName="stop-color" values="#00f7ff;#bd00ff;#00f7ff" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#7928ca">
+        <animate attributeName="stop-color" values="#7928ca;#0b3a4a;#7928ca" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0d0e1b"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#footerGrad)" d="M0,45 Q250,0 500,45 T1000,35 L1000,110 L0,110 Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,45 Q250,0 500,45 T1000,35 L1000,110 L0,110 Z;
+              M0,30 Q250,70 500,30 T1000,50 L1000,110 L0,110 Z;
+              M0,45 Q250,0 500,45 T1000,35 L1000,110 L0,110 Z"/>
+  </path>
+  <text x="500" y="88" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="3" fill="#e0f7ff" opacity="0.85">
+    EOF // SYSTEM ONLINE
+  </text>
+</svg>

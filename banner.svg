@@ -1,0 +1,70 @@
+<svg width="100%" height="210" viewBox="0 0 1000 210" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05050a">
+        <animate attributeName="stop-color" values="#05050a;#0d0e1b;#1a082c;#05050a" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#2e0854">
+        <animate attributeName="stop-color" values="#2e0854;#7928ca;#0b3a4a;#2e0854" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#00f7ff">
+        <animate attributeName="stop-color" values="#00f7ff;#bd00ff;#00f7ff" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f7ff"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bd00ff"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f7ff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#bd00ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Animated waving background shape -->
+  <path fill="url(#bgGrad)" d="M0,0 L1000,0 L1000,155 Q750,210 500,165 T0,165 Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,0 L1000,0 L1000,155 Q750,210 500,165 T0,165 Z;
+              M0,0 L1000,0 L1000,175 Q750,130 500,180 T0,150 Z;
+              M0,0 L1000,0 L1000,155 Q750,210 500,165 T0,165 Z"/>
+  </path>
+
+  <!-- Subtle cyberpunk grid overlay -->
+  <g stroke="#00f7ff" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="40" x2="1000" y2="40"/>
+    <line x1="0" y1="80" x2="1000" y2="80"/>
+    <line x1="0" y1="120" x2="1000" y2="120"/>
+    <line x1="125" y1="0" x2="125" y2="210"/>
+    <line x1="250" y1="0" x2="250" y2="210"/>
+    <line x1="375" y1="0" x2="375" y2="210"/>
+    <line x1="500" y1="0" x2="500" y2="210"/>
+    <line x1="625" y1="0" x2="625" y2="210"/>
+    <line x1="750" y1="0" x2="750" y2="210"/>
+    <line x1="875" y1="0" x2="875" y2="210"/>
+  </g>
+
+  <!-- Sweeping neon scanline -->
+  <rect x="-250" y="0" width="250" height="210" fill="url(#scanGrad)" opacity="0.25">
+    <animate attributeName="x" values="-250;1050" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Main glowing title -->
+  <text x="500" y="88" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="10" fill="url(#textGrad)" filter="url(#glow)">
+    DIVYANSHU
+    <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="500" y="128" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" letter-spacing="3" fill="#e0f7ff">
+    DATA &amp; AI APPS  //  SQL  •  PYTHON  •  TYPESCRIPT
+  </text>
+</svg>
